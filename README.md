@@ -89,17 +89,17 @@ cp .env.example .env.local   # defaults point at the local backend stack
 npm run dev                  # http://localhost:3000
 ```
 
-| Command                | Purpose                                  |
-| ---------------------- | ---------------------------------------- |
-| `npm run dev`          | Development server                       |
-| `npm run build`        | Production build                         |
-| `npm start`            | Serve the production build               |
-| `npm run lint`         | ESLint                                   |
-| `npm run typecheck`    | TypeScript (`tsc --noEmit`)              |
-| `npm test`             | Unit and component tests (Vitest)        |
-| `npm run format`       | Format with Prettier                     |
-| `npm run format:check` | Check formatting                         |
-| `npm run check`        | Lint, type check, format check and tests |
+| Command                | Purpose                                                        |
+| ---------------------- | -------------------------------------------------------------- |
+| `npm run dev`          | Development server                                             |
+| `npm run build`        | Production build                                               |
+| `npm start`            | Serve the production build                                     |
+| `npm run lint`         | ESLint                                                         |
+| `npm run typecheck`    | Route types (`next typegen`), then TypeScript (`tsc --noEmit`) |
+| `npm test`             | Unit and component tests (Vitest)                              |
+| `npm run format`       | Format with Prettier                                           |
+| `npm run format:check` | Check formatting                                               |
+| `npm run check`        | Lint, type check, format check and tests                       |
 
 The local backend allows the origin `http://localhost:3000` (CORS), so run the frontend on port 3000. Locally, sign in with any user name on the mock OAuth page.
 
