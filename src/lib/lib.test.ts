@@ -108,17 +108,19 @@ describe("format", () => {
 
 describe("quiz drafts", () => {
   const ids = ["q1", "q2", "q3"];
+  // A fake, low-entropy key: real keys are random UUIDs from crypto.randomUUID().
+  const draftKey = "draft-test-0000";
 
   it("keeps only valid answers for this quiz's questions", () => {
     const raw = JSON.stringify({
       answers: { q1: 2, q2: 7, q3: 1.5, other: 1 },
       currentIndex: 9,
-      idempotencyKey: "0f8fad5b-d9cb-469f-a165-70867728950e",
+      idempotencyKey: draftKey,
     });
     expect(parseDraft(raw, ids)).toEqual({
       answers: { q1: 2 },
       currentIndex: 2,
-      idempotencyKey: "0f8fad5b-d9cb-469f-a165-70867728950e",
+      idempotencyKey: draftKey,
     });
   });
 
