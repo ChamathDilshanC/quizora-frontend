@@ -1,0 +1,9 @@
+# Reviewed gitleaks false positives (format: commit:file:rule:line).
+# Author: ChamathDilshanC | Created: 2026-12-13 | Last Modified: 2026-12-13
+#
+# 5abb562: a UUID test fixture named `idempotencyKey` in the quiz-draft tests matched the
+# generic-api-key rule. It is not a credential (an idempotency key only de-duplicates a quiz
+# submission). The fixture was replaced by a low-entropy value in a later commit; these entries
+# stay because Git history is never rewritten.
+5abb562e6b3bb62e3de6ab17222ae2f5a6cd8d9f:src/lib/lib.test.ts:generic-api-key:116
+5abb562e6b3bb62e3de6ab17222ae2f5a6cd8d9f:src/lib/lib.test.ts:generic-api-key:121

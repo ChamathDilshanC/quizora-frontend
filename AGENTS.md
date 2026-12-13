@@ -71,7 +71,7 @@ npm test
 npm run build
 ```
 
-`npm run check` runs the first four. There are no E2E tests yet.
+`npm run check` runs the first four. CI (`.github/workflows/ci.yml`) runs all five plus a gitleaks secret scan and must pass before merging. There are no E2E tests yet.
 
 ## 8. Brand Book
 
