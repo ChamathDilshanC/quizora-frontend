@@ -103,6 +103,8 @@ npm run dev                  # http://localhost:3000
 
 The local backend allows the origin `http://localhost:3000` (CORS), so run the frontend on port 3000. Locally, sign in with any user name on the mock OAuth page.
 
+CI (`.github/workflows/ci.yml`) runs `npm ci`, lint, type check, format check, tests and a production build on every pull request and on `main`, plus a gitleaks secret scan.
+
 To add another TailGrids component: `npx @tailgrids/cli@latest add <component>`.
 
 ## Environment configuration
