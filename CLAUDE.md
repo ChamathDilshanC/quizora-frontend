@@ -13,4 +13,13 @@
 
 ## Project commands
 
-None yet — the Next.js project has not been scaffolded. Use only commands documented in README.md.
+```bash
+npm ci                       # install
+cp .env.example .env.local   # local configuration (points at the backend's docker compose stack)
+npm run dev                  # http://localhost:3000
+npm run check                # lint, typecheck, format check, unit tests
+npm run build                # production build
+npx @tailgrids/cli@latest add <component>   # add a TailGrids component
+```
+
+See README.md for the full command and environment tables.
